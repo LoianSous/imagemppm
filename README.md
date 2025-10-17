@@ -1,0 +1,2 @@
+# imagemppm
+texto ppm
